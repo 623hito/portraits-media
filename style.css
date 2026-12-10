@@ -350,3 +350,8 @@ main { position: relative; z-index: 1; padding-top: var(--head); }
 
 /* 仮の写真は顔のアップしかないので、同じ人の2枚目は白黒にして見分けをつける */
 .itv .img-big img, .a-main .pic + .pic img, .a-body .side img { filter: grayscale(1) contrast(1.05); }
+
+/* 特集の2枚目は全身写真（縦1:2）。頭と足が切れないよう、枠を写真の形に合わせる */
+.itv .img-big { width: auto; height: 100%; aspect-ratio: 1 / 2; }
+.itv .img-sml { aspect-ratio: 4 / 5; }
+.a-main .pic + .pic img, .a-lead .visual img { object-position: center 5%; }

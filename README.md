@@ -1,7 +1,7 @@
 # PORTRAITS — 人物紹介メディア（学習用）
 
 100人の人物を紹介するメディアのひな形です。HTML・CSS・JavaScript だけで動き、ビルドは不要です。
-いま入っている人物・文章はすべて架空です。写真は `images` フォルダにあり、AIが生成した実在しない人物の顔（thispersondoesnotexist.com）です。
+いま入っている人物・文章はすべて架空です。写真は `images` フォルダにあり、AIが生成した実在しない人物です（96人の顔は thispersondoesnotexist.com、特集5人の全身と胸から上は画像生成で作成）。
 
 ## ページ
 
