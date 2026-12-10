@@ -12,7 +12,7 @@ const SITE = {
 // 写真は images フォルダに置く。本物に替えるときは同じ名前で上書きするか、photo の場所を書き換える
 
 // トップの背景モザイクに並べる写真（15枚）
-const MOSAIC = Array.from({ length: 15 }, (_, i) => `images/p${String(i * 6 + 1).padStart(3, "0")}.jpg`);
+const MOSAIC = Array.from({ length: 15 }, (_, i) => `https://picsum.photos/seed/mosaic${i + 1}/700/900`);
 
 // ---------------------------------------------------------------------
 // 特集インタビュー（トップで大きく紹介する5人）
