@@ -17,7 +17,7 @@ document.body.insertAdjacentHTML("beforeend", `
   <div class="brand">${SITE.name}</div>
   <p class="tagline">${SITE.tagline}</p>
   <nav><a href="people.html">人物一覧</a><a href="index.html#interview">特集インタビュー</a><a href="index.html#about">このメディアについて</a></nav>
-  <small>掲載している人物・文章は架空、写真はダミーです。</small>
+  <small>掲載している人物・文章は架空です。写真はAIが生成した、実在しない人物です。</small>
 </footer>`);
 
 // 人物カード（トップの流れる列・格子、一覧ページで共通）

@@ -347,3 +347,6 @@ main { position: relative; z-index: 1; padding-top: var(--head); }
   .p-same { padding: 60px 0 80px; }
   .grid.four { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* 仮の写真は顔のアップしかないので、同じ人の2枚目は白黒にして見分けをつける */
+.itv .img-big img, .a-main .pic + .pic img, .a-body .side img { filter: grayscale(1) contrast(1.05); }
