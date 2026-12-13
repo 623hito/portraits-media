@@ -355,3 +355,34 @@ main { position: relative; z-index: 1; padding-top: var(--head); }
 .itv .img-big { width: auto; height: 100%; aspect-ratio: 1 / 2; }
 .itv .img-sml { aspect-ratio: 4 / 5; }
 .a-main .pic + .pic img, .a-lead .visual img { object-position: center 5%; }
+
+/* ---------- このメディアについて（about.html） ---------- */
+.about section { padding: 90px 20px; text-align: center; }
+.about .page-head { padding: 80px 20px 10px; }
+.about h2 { font-size: clamp(24px, 3vw, 44px); letter-spacing: .08em; line-height: 1.6; color: var(--navy); }
+.ab-label { font-family: var(--serif); font-style: italic; font-size: 18px; letter-spacing: .2em; color: var(--blue); margin-bottom: 18px; }
+.ab-text { width: min(720px, 100%); margin: 50px auto 0; }
+.ab-text p, .ab-name p:not(.ab-label) { font-size: clamp(16px, 1.25vw, 19px); line-height: 2.3; margin-bottom: 2em; }
+.ab-views { background: var(--gray); }
+.ab-views ol { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; width: min(1080px, 100%); margin: 56px auto 0; text-align: left; }
+.ab-views li { background: #fff; padding: 40px 32px 44px; border-top: 3px solid var(--navy); }
+.ab-views .no { font-family: var(--serif); font-size: 46px; line-height: 1; color: var(--sky); }
+.ab-views h3 { font-size: 22px; letter-spacing: .08em; margin: 18px 0 14px; color: var(--navy); }
+.ab-views li p, .ab-how dd { font-size: 16px; line-height: 2; }
+.about .ab-name { background: var(--navy); color: #fff; }
+.ab-name .inner { width: min(720px, 100%); margin: 0 auto; }
+.ab-name h2 { color: #fff; margin-bottom: 44px; }
+.ab-name h2 .en { font-family: var(--serif); letter-spacing: .14em; margin-right: .3em; }
+.ab-name .ab-label { color: var(--sky); }
+.ab-name p:last-child { margin-bottom: 0; }
+.ab-how dl { width: min(820px, 100%); margin: 50px auto 0; text-align: left; border-top: 1px solid #ccc; }
+.ab-how dl > div { display: grid; grid-template-columns: 140px 1fr; gap: 24px; padding: 30px 8px; border-bottom: 1px solid #ccc; }
+.ab-how dt { font-size: 20px; font-weight: 700; letter-spacing: .1em; color: var(--navy); }
+@media (max-width: 743px) {
+  .about section { padding: 60px 20px; }
+  .about .page-head { padding: 50px 20px 0; }
+  .ab-views ol { grid-template-columns: 1fr; gap: 16px; margin-top: 36px; }
+  .ab-views li { padding: 28px 24px 30px; }
+  .ab-how dl > div { grid-template-columns: 1fr; gap: 8px; padding: 24px 4px; }
+  .about .pc { display: none; }
+}
