@@ -6,7 +6,6 @@ document.body.insertAdjacentHTML("afterbegin", `
 <header class="site-head">
   <a class="brand" href="index.html">${SITE.name}</a>
   <nav>
-    <a href="people.html">PEOPLE<small>人物一覧</small></a>
     <a href="index.html#interview">INTERVIEW<small>特集</small></a>
     <a href="index.html#about">ABOUT<small>このメディア</small></a>
   </nav>
@@ -16,7 +15,7 @@ document.body.insertAdjacentHTML("beforeend", `
 <footer class="site-foot">
   <div class="brand">${SITE.name}</div>
   <p class="tagline">${SITE.tagline}</p>
-  <nav><a href="people.html">人物一覧</a><a href="index.html#interview">特集インタビュー</a><a href="index.html#about">このメディアについて</a></nav>
+  <nav><a href="index.html#interview">特集インタビュー</a><a href="index.html#about">このメディアについて</a></nav>
   <small>掲載している人物・文章は架空です。写真はAIが生成した、実在しない人物です。</small>
 </footer>`);
 

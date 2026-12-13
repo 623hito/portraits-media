@@ -47,23 +47,16 @@ const SPACES = [
 // 前半・後半に分け、それぞれ「流れる16人＋格子の残り」にする
 const mid = Math.ceil(PEOPLE.length / 2);
 const halves = [PEOPLE.slice(0, mid), PEOPLE.slice(mid)];
-$("#collections").innerHTML = halves.map((half) => {
+// 流れるカードは1本だけ。その下の格子と2本目は外した（2026-12-13）
+$("#collections").innerHTML = halves.slice(0, 1).map((half) => {
   const flow = half.slice(0, 16);
-  const rest = half.slice(16);
-  let grid = "";
-  rest.forEach((p, i) => {
-    grid += card(p);
-    const sp = SPACES.find((s) => s.after === i + 1);
-    if (sp) grid += sp.html;
-  });
   return `
   <section class="sec-slide">
     <h2 class="sec-title fade">PEOPLE <br class="sp">COLLECTION<span class="tag">100 FACES, 100 STORIES</span></h2>
     <div class="splide flow" data-ids="${flow.map((p) => p.id).join(",")}">
       <div class="splide__track"><ul class="splide__list"></ul></div>
     </div>
-  </section>
-  <section class="sec-grid"><div class="grid">${grid}</div></section>`;
+  </section>`;
 }).join("");
 
 // 流れる列：PCは1コマ2人、狭い画面は1コマ3人。幅が変わったら組み直す
