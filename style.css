@@ -372,8 +372,8 @@ main { position: relative; z-index: 1; padding-top: var(--head); }
   .ab-letter p { font-size: 16px; line-height: 2.1; }
 }
 
-/* ---------- 特集インタビュー：写真は冒頭と後半の1枚だけ（2026-12-13） ---------- */
-.a-lead .wrap { display: block; width: min(760px, 90vw); }
+/* ---------- 特集インタビュー：写真は冒頭だけ（2026-12-13） ---------- */
+.a-lead .wrap, .a-body .wrap { display: block; width: min(760px, 90vw); }
 .a-band { height: auto; max-height: none; background: #fff; padding: 10px 0 60px; }
 .a-band .run { position: static; transform: none; color: var(--gray); -webkit-text-stroke: 1px var(--sky); }
 .a-band .run { width: max-content; animation-name: run-x; }
