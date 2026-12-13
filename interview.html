@@ -38,7 +38,6 @@ $("#article").innerHTML = `
 
   <!-- リード -->
   <section class="a-lead"><div class="wrap">
-    <div class="visual fade"><img src="${p.full}" alt=""></div>
     <div class="fade">
       <p class="ep">EPISODE.0${p.id}　${p.role}</p>
       <h2>「${oneLine}」</h2>
@@ -47,9 +46,8 @@ $("#article").innerHTML = `
     </div>
   </div></section>
 
-  <!-- 大きな顔写真の上を、英字が横に流れる帯 -->
+  <!-- 英字が横に流れる帯（写真なし） -->
   <section class="a-band">
-    <img src="${p.face}" alt="">
     <p class="run" aria-hidden="true">${`${p.en}&nbsp;&nbsp;&nbsp;`.repeat(6)}</p>
   </section>
 
